@@ -14,11 +14,7 @@ b) Succeeding lines (line 1, 2 and others):
 
 <node_2_label>;<empty_or_1>; ... ;<empty_or_1>
 
-.
-
-.
-
-.
+...
 
 <node_n_label>;<empty_or_1>; ... ;<empty_or_1>
 
