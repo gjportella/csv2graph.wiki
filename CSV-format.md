@@ -13,9 +13,13 @@ b) Succeeding lines (line 1, 2 and others):
 <node_1_label>;<empty_or_1>;...;<empty_or_1>
 
 <node 2 label>;<empty_or_1>;...;<empty_or_1>
+
 .
+
 .
+
 .
+
 <node_n_label>;<empty_or_1>;...;<empty_or_1>
 
 Where 1 indicates a transition from node ith to node jth (that is from line i and column j).
