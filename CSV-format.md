@@ -4,11 +4,11 @@ CSV is a text-based file format. It is composed by data separated by a delimiter
  
 Assuming the delimiter character has the value of ';', the CSV has the following format:
 
-a) Line 0 (or the CSV first line):
+a) Line 1 (or the CSV first line):
 
     <graph_name>;<node_1_label>;<node_2_label>; ... ;<node_n_label>
 
-b) Succeeding lines (line 1, 2 and others):
+b) Succeeding lines (line 2, 3 and others):
 
     <node_1_label>;<empty_or_1>; ... ;<empty_or_1>
     <node_2_label>;<empty_or_1>; ... ;<empty_or_1>
