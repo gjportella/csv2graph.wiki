@@ -15,4 +15,4 @@ b) Succeeding lines (line 1, 2 and others):
 .
 <node n label>;<empty or 1>; ... ;<empty or 1>
 
-Where 1 indicates a transition from node jth to node ith (from line j and column i).
+Where 1 indicates a transition from node ith to node jth (that is from line i and column j).
