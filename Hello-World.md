@@ -4,10 +4,10 @@ Step 1: create you CSV file.
 
 In this step, create a simple CSV file with a graph containing 3 nodes. Copy the text below into a text file and save it as “sample.csv”.
 
-sample;1;2;3
-1;;1;
-2;1;;1
-3;1;;1
+    sample;1;2;3
+    1;;1;
+    2;1;;1
+    3;1;;1
 
 Step 2: convert the CSV to DOT language.
 
