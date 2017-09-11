@@ -4,3 +4,4 @@ The file is in .jar format, so you must have a Java Virtual Machine installed (s
 
 After you download it, just double-clock on .jar file and the following application should run (see that due to Portuguese-Brazil localization, the text labels and button labels may change).
 
+![csv2graph GUI](https://github.com/gjportella/csv2graph/blob/master/images/csv2graph.png)
