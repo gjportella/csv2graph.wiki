@@ -1,6 +1,6 @@
 The CSV File Format
 
-CSV is a text-based file format. It is composed by data separated by a delimiter character, with each line ending with a LF or CRLF character. In Java language, the ending line is represented by the '\n' character.
+CSV is a text-based file format. It is composed by data separated by a delimiter character, with each line ending with a LF or CRLF character. In Java language, the ending line character is represented by the '\n' character.
  
 Assuming the delimiter character has the value of ';', the CSV has the following format:
 
