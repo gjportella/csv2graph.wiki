@@ -6,19 +6,16 @@ Assuming the delimiter character has the value of ';', the CSV has the following
 
 a) Line 0 (or the CSV first line):
 
-<name of the graph>;<node 1 label>;<node 2 label>; ... ; <node n label>
+<graph_name>;<node_1_label>;<node_2_label>;...;<node_n_label>
 
 b) Succeeding lines (line 1, 2 and others):
-<node 1 label>;<empty or 1>; ... ;<empty or 1>
 
-<node 2 label>;<empty or 1>; ... ;<empty or 1>
+<node_1_label>;<empty_or_1>;...;<empty_or_1>
 
+<node 2 label>;<empty_or_1>;...;<empty_or_1>
 .
-
 .
-
 .
-
-<node n label>;<empty or 1>; ... ;<empty or 1>
+<node_n_label>;<empty_or_1>;...;<empty_or_1>
 
 Where 1 indicates a transition from node ith to node jth (that is from line i and column j).
